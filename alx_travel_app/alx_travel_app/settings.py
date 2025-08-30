@@ -27,6 +27,11 @@ DEBUG = True
 
 ALLOWED_HOSTS = []
 
+CELERY_BROKER_URL = "redis://localhost:6379/0"  # Redis broker
+CELERY_RESULT_BACKEND = "redis://localhost:6379/0"
+
+DEFAULT_FROM_EMAIL = "mesterrachid2002@gmail.com"
+EMAIL_BACKEND = "django.core.mail.backends.console.EmailBackend"
 
 # Application definition
 
